@@ -1,0 +1,120 @@
+body {
+  background: #f8faff;
+  margin: 0;
+  font-family: 'Segoe UI', 'Arial', sans-serif;
+}
+.main-container {
+  max-width: 900px;
+  margin: 2.5rem auto;
+  padding: 16px;
+}
+.header-brand {
+  text-align: center;
+  color: #1976d2;
+  margin-bottom: 2.5rem;
+  font-size: 2.7rem;
+  letter-spacing: 2px;
+}
+.card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 3px 15px 0 rgba(44, 62, 80, 0.08);
+  padding: 32px 28px 24px 28px;
+  margin: 0 auto 36px auto;
+}
+.login-card {
+  max-width: 380px;
+}
+.main-btn {
+  margin-top: 10px;
+  padding: 8px 18px;
+  border-radius: 8px;
+  background: #1976d2;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 2px 7px rgba(18,52,77,0.09);
+  letter-spacing: 1.2px;
+  transition: background 0.1s;
+}
+.main-btn:hover {
+  background: #186ab7;
+}
+input {
+  margin: 7px 0px 2px 0px;
+  padding: 7px 9px;
+  font-size: 1rem;
+  border: 1px solid #bfc8d4;
+  border-radius: 6px;
+  background: #f3f5fa;
+}
+.feedback {
+  margin-top: 18px;
+  margin-left: 2px;
+  color: #388e3c;
+  font-weight: 500;
+}
+.flights-section {
+  margin-top: 15px;
+}
+.flights-grid {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.flight-card {
+  min-width: 265px;
+  max-width: 330px;
+  background: linear-gradient(120deg, #e0ecfc 0%, #fbfcfa 100%);
+  border-radius: 18px;
+  box-shadow: 0 3px 17px 0 rgba(97,120,147,0.09);
+  padding: 20px 18px 22px 22px;
+  margin-bottom: 14px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.airline {
+  font-size: 1.11rem;
+  font-weight: bold;
+  color: #1976d2;
+  letter-spacing: 1.2px;
+  margin-bottom: 5px;
+}
+.route {
+  font-size: 1.25rem;
+  margin-bottom: 7px;
+  color: #232441;
+  word-spacing: 5px;
+  padding-bottom: 2px;
+}
+.arrow {
+  margin: 0 10px;
+  color: #a7b1c2;
+}
+.flight-detail {
+  font-size: 0.98rem;
+  margin-bottom: 2px;
+  color: #49525c;
+}
+.price {
+  margin: 8px 0 8px 0;
+  font-size: 1.28rem;
+  font-weight: bold;
+  color: #0d803d;
+}
+.pay-card {
+  max-width: 380px;
+  margin: 0 auto;
+  text-align: left;
+}
+.book-success {
+  text-align: center;
+  padding: 38px 24px;
+}
+h2, h3 {
+  margin-top: 0;
+}
